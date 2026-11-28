@@ -1,0 +1,77 @@
+* { box-sizing: border-box; }
+body {
+  width: 400px;
+  margin: 0;
+  color: #28271f;
+  background: #faf8f2;
+  font: 14px/1.45 system-ui, sans-serif;
+}
+header, .row, .actions { display: flex; align-items: center; gap: 8px; }
+header { padding: 16px 20px; border-bottom: 1px solid #e4ded1; }
+main { padding: 16px 20px 20px; }
+h1, h2, p, blockquote { margin: 0; }
+h1, blockquote { font-family: Georgia, serif; font-weight: 400; }
+h1 { font-size: 27px; }
+h2 { font-size: 16px; font-weight: 600; }
+button, input { font: inherit; }
+button { cursor: pointer; }
+button:disabled { cursor: wait; opacity: .65; }
+:focus-visible { outline: 2px solid #78501d; outline-offset: 2px; }
+#save {
+  width: 100%;
+  min-height: 40px;
+  border: 0;
+  border-radius: 8px;
+  color: #fff;
+  background: #6e3d17;
+  font-weight: 600;
+}
+#save:hover { background: #552e11; }
+#status { min-height: 20px; margin: 8px 0 16px; color: #625747; font-size: 13px; }
+#status.error { color: #9a3427; }
+.row { justify-content: space-between; margin-bottom: 8px; }
+#count { color: #625747; font-variant-numeric: tabular-nums; }
+input {
+  width: 100%;
+  min-height: 40px;
+  padding: 8px 12px;
+  border: 1px solid #bcb3a3;
+  border-radius: 8px;
+  background: #fffdf8;
+  color: inherit;
+}
+#empty:not(:empty) { margin-top: 12px; color: #625747; }
+ul { max-height: 336px; overflow-y: auto; list-style: none; padding: 0; margin: 12px 0 0; }
+ul:empty { margin: 0; }
+li { padding: 12px 0; border-top: 1px solid #e4ded1; }
+blockquote {
+  padding-left: 12px;
+  border-left: 3px solid #b87e44;
+  font-size: 16px;
+  max-height: 132px;
+  overflow: auto;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+li a {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  margin: 8px 0 8px 16px;
+  color: #6e3d17;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.actions { margin-left: 16px; }
+.actions button {
+  min-height: 32px;
+  padding: 4px 8px;
+  border: 1px solid #ded6c9;
+  border-radius: 8px;
+  background: transparent;
+  color: #554737;
+}
+.actions button:hover { background: #eee8dc; }
+
+

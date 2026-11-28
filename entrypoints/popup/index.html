@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="bg">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Цитатник</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header>
+    <img src="/icon32.png" width="32" height="32" alt="">
+    <h1>Цитатник</h1>
+  </header>
+  <main>
+    <button id="save" type="button">Запази маркирания текст</button>
+    <p id="status" role="status"></p>
+    <div class="row">
+      <h2>Откъси</h2>
+      <span id="count"></span>
+    </div>
+    <input id="search" type="search" aria-label="Търси в откъсите" placeholder="Търси по текст или източник">
+    <p id="empty"></p>
+    <ul id="list"></ul>
+  </main>
+  <template id="item">
+    <li>
+      <blockquote></blockquote>
+      <a target="_blank" rel="noopener noreferrer"></a>
+      <div class="actions">
+        <button type="button" data-copy>Копирай</button>
+        <button type="button" data-remove>Изтрий</button>
+      </div>
+    </li>
+  </template>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
+
